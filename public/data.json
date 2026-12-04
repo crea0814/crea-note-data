@@ -38,6 +38,50 @@
  ],
  "articles": [
   {
+   "id": 194935032,
+   "title": "桃咲りのあの推し活日記 第13話「推し色に弱い」💗",
+   "url": "https://note.com/crea_2525/n/nea65492dfd3a",
+   "date": "2026-12-03",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/344272806/rectangle_large_type_2_8345c60145f8378f157e5fb16adb697c.png?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/344272806/rectangle_large_type_2_8345c60145f8378f157e5fb16adb697c.png?fit=bounds&quality=80&width=720",
+   "like": 1,
+   "price": 0,
+   "tags": [
+    "#推し活",
+    "#創作漫画",
+    "#オリジナル漫画",
+    "#推し活日記",
+    "#推し色",
+    "#CreaStudio",
+    "#桃咲りのあ"
+   ],
+   "cat": "diary",
+   "excerpt": "こんばんは、CREAstudioです🌸『桃咲りのあの推し活日記』も、今回で第13話になりました☺今回のお話は「推し色に弱い」。お買い物をしているときふと目に入った雑貨が推しのイメージカラーだったら……。それだけで、なんだか特別なものに見えてしまうことってありませんか？",
+   "images": 5
+  },
+  {
+   "id": 194850406,
+   "title": "手帳に書きたい、ちいさな楽しみリスト",
+   "url": "https://note.com/crea_2525/n/n13a91a9b0840",
+   "date": "2026-12-03",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/344089331/rectangle_large_type_2_ae606db979d9ee59c45f05a45bcaf04d.jpg?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/344089331/rectangle_large_type_2_ae606db979d9ee59c45f05a45bcaf04d.jpg?fit=bounds&quality=80&width=720",
+   "like": 0,
+   "price": 0,
+   "tags": [
+    "#日常",
+    "#手帳",
+    "#小さな幸せ",
+    "#暮らしを楽しむ",
+    "#手帳時間",
+    "#ほっこり時間",
+    "#CreaStudio"
+   ],
+   "cat": "column",
+   "excerpt": "手帳を開くとつい予定ややらなきゃいけないことばかりを書いてしまいませんか？お買い物の予定、忘れたくない用事明日までに済ませたいこと。そんなページの片隅に自分のための小さな楽しみを書き足してみるのも素敵だなと思います。楽しみなことを、ひとつだけお気に入りのお菓子を食べる。気になっていた漫画を読む。",
+   "images": 4
+  },
+  {
    "id": 194721640,
    "title": "あなたのお気に入りはどの子？CREAstudioのキャラクターたちと過ごす、ほっこり時間🌷",
    "url": "https://note.com/crea_2525/n/nf957602fa5da",
@@ -438,8 +482,8 @@
   }
  ],
  "stats": {
-  "count": 19,
-  "likes": 31
+  "count": 21,
+  "likes": 32
  },
- "generatedAt": "2026-12-03 01:57"
+ "generatedAt": "2026-12-04 14:00"
 }
