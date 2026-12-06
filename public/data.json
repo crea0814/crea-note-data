@@ -38,13 +38,58 @@
  ],
  "articles": [
   {
+   "id": 195609582,
+   "title": "雪の降る夜にだけ開く、小さな星の図書館｜日曜日の特別な物語❄️",
+   "url": "https://note.com/crea_2525/n/nafed9747b6dc",
+   "date": "2026-12-06",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/345774093/rectangle_large_type_2_3c1724ba8061b7448ae8b6c30b590c03.png?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/345774093/rectangle_large_type_2_3c1724ba8061b7448ae8b6c30b590c03.png?fit=bounds&quality=80&width=720",
+   "like": 0,
+   "price": 0,
+   "tags": [
+    "#創作",
+    "#短編小説",
+    "#ファンタジー",
+    "#メンバーシップ",
+    "#ほっこり",
+    "#メンバー限定",
+    "#冬の物語",
+    "#CreaStudio"
+   ],
+   "cat": "story",
+   "excerpt": "雪が降る夜には、いつもの街が少し違って見えます。街灯に照らされた雪の粒や、窓からこぼれる温かな明かり。そんな冬の景色の中に、不思議な図書館があったら……。今夜は、ほっこり創作部のみなさんに小さなファンタジーをお届けします。温かい飲み物を片手に、ゆっくり楽しんでいただけたらうれしいです。",
+   "images": 4
+  },
+  {
+   "id": 195605657,
+   "title": "手紙が届く小さな花屋さん｜心がほどける3分間の物語🌷",
+   "url": "https://note.com/crea_2525/n/ndd1e73d6c994",
+   "date": "2026-12-06",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/345765259/rectangle_large_type_2_a9b7664c8944885715473bc506e938eb.png?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/345765259/rectangle_large_type_2_a9b7664c8944885715473bc506e938eb.png?fit=bounds&quality=80&width=720",
+   "like": 1,
+   "price": 0,
+   "tags": [
+    "#創作",
+    "#短編小説",
+    "#ショートストーリー",
+    "#ほっこり",
+    "#花屋",
+    "#心温まる話",
+    "#CreaStudio"
+   ],
+   "cat": "story",
+   "excerpt": "街のはずれに、小さな花屋さんがありました。お店の扉には、淡い紫色のリボン。窓辺には、色とりどりのお花が並んでいます。その花屋さんには、少し変わったサービスがありました。お花を買わなくても、手紙を一通、預けることができるのです。店先に置かれた木製のポストには、こんな言葉が書かれていました。",
+   "images": 4
+  },
+  {
    "id": 195364167,
    "title": "あなたならどれを選ぶ？ときめく雑貨屋さんの小さな宝物🎀",
    "url": "https://note.com/crea_2525/n/na6de3d176e20",
    "date": "2026-12-05",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/345229193/rectangle_large_type_2_ab6123cded96d58d23bf0f6592ad8767.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/345229193/rectangle_large_type_2_ab6123cded96d58d23bf0f6592ad8767.png?fit=bounds&quality=80&width=720",
-   "like": 1,
+   "like": 2,
    "price": 0,
    "tags": [
     "#イラスト",
@@ -504,8 +549,8 @@
   }
  ],
  "stats": {
-  "count": 22,
-  "likes": 33
+  "count": 24,
+  "likes": 35
  },
- "generatedAt": "2026-12-06 21:56"
+ "generatedAt": "2026-12-07 06:09"
 }
