@@ -38,6 +38,53 @@
  ],
  "articles": [
   {
+   "id": 196462953,
+   "title": "推しの魅力を、さりげなく伝えたい♡｜桃咲りのあの推し活日記 第15話",
+   "url": "https://note.com/crea_2525/n/naee20ca9032c",
+   "date": "2026-12-10",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/347636729/rectangle_large_type_2_2f73d02a029335b2130524b239a144c7.png?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/347636729/rectangle_large_type_2_2f73d02a029335b2130524b239a144c7.png?fit=bounds&quality=80&width=720",
+   "like": 0,
+   "price": 0,
+   "tags": [
+    "#漫画",
+    "#推し活",
+    "#創作漫画",
+    "#日常漫画",
+    "#オリジナル漫画",
+    "#推しのいる生活",
+    "#推し活あるある",
+    "#CreaStudio",
+    "#桃咲りのあの推し活日記",
+    "#桃咲りのあ"
+   ],
+   "cat": "diary",
+   "excerpt": "大好きな推しの魅力を、誰かにも知ってもらいたい💕お気に入りの曲を聴いてほしかったり、素敵なところを伝えたくなったり。推し活をしていると、そんな気持ちになることがあります✨桃咲りのあの推し活日記第15話「布教はさりげなく」好きだからこそ、",
+   "images": 2
+  },
+  {
+   "id": 196338658,
+   "title": "短い物語を楽しみたい日に",
+   "url": "https://note.com/crea_2525/n/ne6e8a3d07e95",
+   "date": "2026-12-10",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/347368384/rectangle_large_type_2_e7a1009d0203207253e8a09d94454e7a.jpg?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/347368384/rectangle_large_type_2_e7a1009d0203207253e8a09d94454e7a.jpg?fit=bounds&quality=80&width=720",
+   "like": 1,
+   "price": 0,
+   "tags": [
+    "#短編小説",
+    "#物語",
+    "#創作活動",
+    "#読書好き",
+    "#読書時間",
+    "#ほっこり時間",
+    "#CreaStudio"
+   ],
+   "cat": "story",
+   "excerpt": "長い物語をじっくり楽しむ日もあればほんの数分だけ物語の世界に遊びに行きたくなる日もあります☺️短い物語の魅力はちょっとした空き時間にも自分とは違う誰かの日常に出会えること🌸今日はそんな短い物語をその日の気分に合わせて楽しむ方法をご紹介したいと思います🎶お気に入りのカップで温かい飲み物を楽しんだり帰り…",
+   "images": 4
+  },
+  {
    "id": 196229805,
    "title": "パフェが溶ける前に撮りたい！推し活写真のむずかしさ｜桃咲りのあの推し活日記 第14話",
    "url": "https://note.com/crea_2525/n/n980a8c3e75d1",
@@ -47,8 +94,8 @@
    "like": 1,
    "price": 0,
    "tags": [
-    "#カフェ",
     "#推し活",
+    "#カフェ",
     "#創作漫画",
     "#日常漫画",
     "#いちごパフェ",
@@ -473,8 +520,8 @@
     "#AI活用",
     "#初心者",
     "#AI初心者",
-    "#AIとつくってみた",
     "#AI漫画",
+    "#AIとつくってみた",
     "#桃咲りのあの推し活日記"
    ],
    "cat": "diary",
@@ -615,8 +662,8 @@
   }
  ],
  "stats": {
-  "count": 27,
-  "likes": 37
+  "count": 29,
+  "likes": 38
  },
- "generatedAt": "2026-12-10 02:41"
+ "generatedAt": "2026-12-11 04:18"
 }
