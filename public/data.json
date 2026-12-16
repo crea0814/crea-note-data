@@ -38,13 +38,36 @@
  ],
  "articles": [
   {
+   "id": 197825088,
+   "title": "かわいいだけじゃない♡ ",
+   "url": "https://note.com/crea_2525/n/nd5c937868e82",
+   "date": "2026-12-16",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/350696823/rectangle_large_type_2_149306db6d8361007b2d129e0d5b3df3.jpg?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/350696823/rectangle_large_type_2_149306db6d8361007b2d129e0d5b3df3.jpg?fit=bounds&quality=80&width=720",
+   "like": 0,
+   "price": 0,
+   "tags": [
+    "#AI活用",
+    "#AIイラスト",
+    "#AI画像生成",
+    "#キャラクター",
+    "#創作活動",
+    "#世界観",
+    "#オリジナル作品",
+    "#CreaStudio"
+   ],
+   "cat": "story",
+   "excerpt": "一枚のイラストを見ただけでなんとなくその作品らしさを感じることってありませんか？キャラクターの表情や物語の中に登場する小物。",
+   "images": 3
+  },
+  {
    "id": 197589457,
    "title": "推し友のひとこと|【第17話】桃咲りのあの推し活日記",
    "url": "https://note.com/crea_2525/n/n186091ca83f3",
    "date": "2026-12-15",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/350177373/rectangle_large_type_2_dc1f6695d5d327db8072eab690443678.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/350177373/rectangle_large_type_2_dc1f6695d5d327db8072eab690443678.png?fit=bounds&quality=80&width=720",
-   "like": 1,
+   "like": 2,
    "price": 0,
    "tags": [
     "#推し活",
@@ -436,8 +459,8 @@
     "#ほっこり",
     "#キャラクター紹介",
     "#CreaStudio",
-    "#しおもち",
     "#桃咲りのあ",
+    "#しおもち",
     "#みるりぃ"
    ],
    "cat": "chara",
@@ -500,8 +523,8 @@
    "like": 0,
    "price": 0,
    "tags": [
-    "#癒し",
     "#AIイラスト",
+    "#癒し",
     "#LINEスタンプ",
     "#オリジナルキャラクター",
     "#キャラクター紹介",
@@ -531,8 +554,8 @@
     "#ほっこり",
     "#キャラクター紹介",
     "#CreaStudio",
-    "#しおもち",
     "#桃咲りのあ",
+    "#しおもち",
     "#みるりぃ"
    ],
    "cat": "chara",
@@ -581,8 +604,8 @@
     "#創作漫画",
     "#CreaStudio",
     "#桃咲りのあの推し活日記",
-    "#しおもち",
-    "#桃咲りのあ"
+    "#桃咲りのあ",
+    "#しおもち"
    ],
    "cat": "stamp",
    "excerpt": "こんにちは、CREAstudioです🌸皆さんは、今日はどんな気分で過ごしていますか？ゆっくりのんびりしたい気分？それとも、大好きなものに夢中になりたい気分？今回は、CREAstudioのふたつのキャラクターをご紹介します。あなたのお気に入りが見つかるかもしれません。🐰 ほっとひと息。",
@@ -820,8 +843,8 @@
   }
  ],
  "stats": {
-  "count": 36,
-  "likes": 58
+  "count": 37,
+  "likes": 59
  },
- "generatedAt": "2026-12-16 09:03"
+ "generatedAt": "2026-12-17 00:07"
 }
