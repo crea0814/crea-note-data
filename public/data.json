@@ -38,13 +38,57 @@
  ],
  "articles": [
   {
+   "id": 197589457,
+   "title": "推し友のひとこと|【第17話】桃咲りのあの推し活日記",
+   "url": "https://note.com/crea_2525/n/n186091ca83f3",
+   "date": "2026-12-15",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/350177373/rectangle_large_type_2_dc1f6695d5d327db8072eab690443678.png?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/350177373/rectangle_large_type_2_dc1f6695d5d327db8072eab690443678.png?fit=bounds&quality=80&width=720",
+   "like": 1,
+   "price": 0,
+   "tags": [
+    "#推し活",
+    "#創作漫画",
+    "#AI漫画",
+    "#日常漫画",
+    "#オリジナル漫画",
+    "#推し友",
+    "#CreaStudio",
+    "#ほっこり漫画",
+    "#桃咲りのあ"
+   ],
+   "cat": "diary",
+   "excerpt": "好きなものの話を気兼ねなくできる相手がいる🌷それってとても素敵なことですよね☺推し活を楽しんでいてもなんとなく元気が出ない日や気持ちが沈んでしまう日はあるもの。今回のりのあは、",
+   "images": 2
+  },
+  {
+   "id": 197502012,
+   "title": "あなたはどの色が好き？",
+   "url": "https://note.com/crea_2525/n/n87ba289ea792",
+   "date": "2026-12-15",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/349985801/rectangle_large_type_2_ee7aaa8b3e243304ee0eecbb147cd308.jpg?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/349985801/rectangle_large_type_2_ee7aaa8b3e243304ee0eecbb147cd308.jpg?fit=bounds&quality=80&width=720",
+   "like": 1,
+   "price": 0,
+   "tags": [
+    "#イラスト",
+    "#かわいい",
+    "#好きな色",
+    "#色のある暮らし",
+    "#CreaStudio"
+   ],
+   "cat": "gallery",
+   "excerpt": "同じイラストでも色が変わるだけでまるで違う物語が始まりそうに見えることがありますよね🌸ピンクならちょっぴり甘い気持ちラベンダーなら🪻夢の中にいるような気分🦄💭💗🍼いちごミルク🍼淡いピンクとクリーム色の組み合わせ。",
+   "images": 5
+  },
+  {
    "id": 197267133,
    "title": "創作を続ける小さな習慣",
    "url": "https://note.com/crea_2525/n/nf37c3ec5ff2c",
    "date": "2026-12-14",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/349466942/rectangle_large_type_2_37c5a58c75a42a7c760e92cad8aff3e8.jpg?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/349466942/rectangle_large_type_2_37c5a58c75a42a7c760e92cad8aff3e8.jpg?fit=bounds&quality=80&width=720",
-   "like": 0,
+   "like": 1,
    "price": 0,
    "tags": [
     "#イラスト",
@@ -110,7 +154,7 @@
    "date": "2026-12-11",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/348151568/rectangle_large_type_2_e73546344bd64cbc478b215c4214788b.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/348151568/rectangle_large_type_2_e73546344bd64cbc478b215c4214788b.png?fit=bounds&quality=80&width=720",
-   "like": 1,
+   "like": 2,
    "price": 0,
    "tags": [
     "#推し活",
@@ -316,12 +360,12 @@
    "date": "2026-12-05",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/345229193/rectangle_large_type_2_ab6123cded96d58d23bf0f6592ad8767.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/345229193/rectangle_large_type_2_ab6123cded96d58d23bf0f6592ad8767.png?fit=bounds&quality=80&width=720",
-   "like": 3,
+   "like": 4,
    "price": 0,
    "tags": [
     "#イラスト",
-    "#かわいいもの",
     "#読者参加型",
+    "#かわいいもの",
     "#かわいい雑貨",
     "#ほっこり時間",
     "#雑貨好き",
@@ -338,7 +382,7 @@
    "date": "2026-12-03",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/344272806/rectangle_large_type_2_8345c60145f8378f157e5fb16adb697c.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/344272806/rectangle_large_type_2_8345c60145f8378f157e5fb16adb697c.png?fit=bounds&quality=80&width=720",
-   "like": 1,
+   "like": 2,
    "price": 0,
    "tags": [
     "#推し活",
@@ -551,7 +595,7 @@
    "date": "2026-11-29",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/341631491/rectangle_large_type_2_43515b28cb348f4ebcd652c96d8ae174.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/341631491/rectangle_large_type_2_43515b28cb348f4ebcd652c96d8ae174.png?fit=bounds&quality=80&width=720",
-   "like": 4,
+   "like": 5,
    "price": 0,
    "tags": [
     "#推し活",
@@ -574,7 +618,7 @@
    "date": "2026-10-31",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/330283946/rectangle_large_type_2_26382f56d05a4fc3aa560be1cd8a05aa.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/330283946/rectangle_large_type_2_26382f56d05a4fc3aa560be1cd8a05aa.png?fit=bounds&quality=80&width=720",
-   "like": 2,
+   "like": 3,
    "price": 0,
    "tags": [
     "#皆様",
@@ -592,7 +636,7 @@
    "date": "2026-10-29",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/329880014/rectangle_large_type_2_19606560b5057359be3a989f595fade9.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/329880014/rectangle_large_type_2_19606560b5057359be3a989f595fade9.png?fit=bounds&quality=80&width=720",
-   "like": 1,
+   "like": 2,
    "price": 0,
    "tags": [
     "#note初心者",
@@ -611,7 +655,7 @@
    "date": "2026-10-25",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/328284836/rectangle_large_type_2_1d318a1283484a903a9f20e4e176acdc.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/328284836/rectangle_large_type_2_1d318a1283484a903a9f20e4e176acdc.png?fit=bounds&quality=80&width=720",
-   "like": 1,
+   "like": 2,
    "price": 0,
    "tags": [
     "#10話",
@@ -628,7 +672,7 @@
    "date": "2026-10-24",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/327881979/rectangle_large_type_2_28b15be2aa02fe8316bcd8d56e44ee6e.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/327881979/rectangle_large_type_2_28b15be2aa02fe8316bcd8d56e44ee6e.png?fit=bounds&quality=80&width=720",
-   "like": 4,
+   "like": 5,
    "price": 0,
    "tags": [
     "#AI活用",
@@ -649,7 +693,7 @@
    "date": "2026-10-23",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/327484808/rectangle_large_type_2_9c267cead8fae29f17911b5f9512d87c.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/327484808/rectangle_large_type_2_9c267cead8fae29f17911b5f9512d87c.png?fit=bounds&quality=80&width=720",
-   "like": 2,
+   "like": 3,
    "price": 0,
    "tags": [
     "#バイク",
@@ -668,7 +712,7 @@
    "date": "2026-10-22",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/327247317/rectangle_large_type_2_ea040732e90d7a0aea12ecb617146256.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/327247317/rectangle_large_type_2_ea040732e90d7a0aea12ecb617146256.png?fit=bounds&quality=80&width=720",
-   "like": 3,
+   "like": 4,
    "price": 0,
    "tags": [
     "#AI漫画",
@@ -702,7 +746,7 @@
    "date": "2026-10-20",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/326256613/rectangle_large_type_2_a36c54be846036f6859770289d7d88c0.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/326256613/rectangle_large_type_2_a36c54be846036f6859770289d7d88c0.png?fit=bounds&quality=80&width=720",
-   "like": 3,
+   "like": 4,
    "price": 0,
    "tags": [
     "#漫画",
@@ -776,8 +820,8 @@
   }
  ],
  "stats": {
-  "count": 34,
-  "likes": 44
+  "count": 36,
+  "likes": 58
  },
- "generatedAt": "2026-12-15 05:29"
+ "generatedAt": "2026-12-16 09:03"
 }
