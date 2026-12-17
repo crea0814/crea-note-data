@@ -38,13 +38,35 @@
  ],
  "articles": [
   {
+   "id": 197966866,
+   "title": "みんなで想像する小さな物語の舞台",
+   "url": "https://note.com/crea_2525/n/nbcaf91b815f5",
+   "date": "2026-12-17",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/351000157/rectangle_large_type_2_d6b8a059e9ae7f38e4142bb60454a475.jpg?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/351000157/rectangle_large_type_2_d6b8a059e9ae7f38e4142bb60454a475.jpg?fit=bounds&quality=80&width=720",
+   "like": 2,
+   "price": 0,
+   "tags": [
+    "#物語",
+    "#創作活動",
+    "#創作漫画",
+    "#オリジナル作品",
+    "#ほっこり時間",
+    "#読者参加",
+    "#CreaStudio"
+   ],
+   "cat": "story",
+   "excerpt": "物語の中に登場する場所ってなんだか不思議な魅力がありますよね☺️おしゃれなカフェだったり静かな本屋さんだったり同じキャラクターでも過ごす場所が変わるだけでいつもとは少し違った物語が始まりそうですよね！小さな街角のカフェ窓際の席に差し込む優しい光とふんわり漂う甘い香り。",
+   "images": 4
+  },
+  {
    "id": 197825088,
    "title": "かわいいだけじゃない♡ ",
    "url": "https://note.com/crea_2525/n/nd5c937868e82",
    "date": "2026-12-16",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/350696823/rectangle_large_type_2_149306db6d8361007b2d129e0d5b3df3.jpg?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/350696823/rectangle_large_type_2_149306db6d8361007b2d129e0d5b3df3.jpg?fit=bounds&quality=80&width=720",
-   "like": 0,
+   "like": 2,
    "price": 0,
    "tags": [
     "#AI活用",
@@ -91,7 +113,7 @@
    "date": "2026-12-15",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/349985801/rectangle_large_type_2_ee7aaa8b3e243304ee0eecbb147cd308.jpg?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/349985801/rectangle_large_type_2_ee7aaa8b3e243304ee0eecbb147cd308.jpg?fit=bounds&quality=80&width=720",
-   "like": 1,
+   "like": 2,
    "price": 0,
    "tags": [
     "#イラスト",
@@ -843,8 +865,8 @@
   }
  ],
  "stats": {
-  "count": 37,
-  "likes": 59
+  "count": 38,
+  "likes": 64
  },
- "generatedAt": "2026-12-17 00:07"
+ "generatedAt": "2026-12-17 19:48"
 }
