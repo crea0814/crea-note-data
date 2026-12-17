@@ -38,6 +38,29 @@
  ],
  "articles": [
   {
+   "id": 198061320,
+   "title": "イラストの小さな魔法♡ ",
+   "url": "https://note.com/crea_2525/n/n24414e55a28c",
+   "date": "2026-12-17",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/351207187/rectangle_large_type_2_ac337af16d354e0eef1b9b95515ec86a.png?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/351207187/rectangle_large_type_2_ac337af16d354e0eef1b9b95515ec86a.png?fit=bounds&quality=80&width=720",
+   "like": 1,
+   "price": 0,
+   "tags": [
+    "#イラスト",
+    "#AI活用",
+    "#デザイン",
+    "#創作活動",
+    "#ai創作",
+    "#構図",
+    "#配色",
+    "#CreaStudio"
+   ],
+   "cat": "gallery",
+   "excerpt": "同じ花を描いたイラストでも背景の色や置かれている場所によって受ける印象は少しずつ変わりますよね(*'ω'*)明るいピンクなら可愛らしく淡いラベンダーなら夢の中のように✨色と構図には言葉を使わずに雰囲気を伝える力があります。色の割合を変えてみるクリーム、ピンク、ラベンダー。",
+   "images": 4
+  },
+  {
    "id": 197966866,
    "title": "みんなで想像する小さな物語の舞台",
    "url": "https://note.com/crea_2525/n/nbcaf91b815f5",
@@ -865,8 +888,8 @@
   }
  ],
  "stats": {
-  "count": 38,
-  "likes": 64
+  "count": 39,
+  "likes": 65
  },
- "generatedAt": "2026-12-17 19:48"
+ "generatedAt": "2026-12-18 03:13"
 }
