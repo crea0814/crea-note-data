@@ -38,6 +38,27 @@
  ],
  "articles": [
   {
+   "id": 198199369,
+   "title": "冬の1分物語｜手袋が片方だけ帰ってきた日♡",
+   "url": "https://note.com/crea_2525/n/n3f6096216b5a",
+   "date": "2026-12-18",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/351502651/rectangle_large_type_2_a68be5859966e00821a3abedc0e86802.jpg?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/351502651/rectangle_large_type_2_a68be5859966e00821a3abedc0e86802.jpg?fit=bounds&quality=80&width=720",
+   "like": 1,
+   "price": 0,
+   "tags": [
+    "#ショートストーリー",
+    "#掌編小説",
+    "#冬の物語",
+    "#絵本のような世界",
+    "#CreaStudio",
+    "#1分で読める物語"
+   ],
+   "cat": "story",
+   "excerpt": "雪がちらつく夕方パン屋さんが店先を掃いていると赤い手袋がひとつ落ちていました。拾い上げると手首のところに白い毛糸が一周。パン屋さんはそっと雪を払いました。「この子なら、窓から見えるかな」パン屋さんは手袋を窓辺に置き小さな紙に「おむかえ待ち」と書きました。その日の閉店間際、ベルがちりんと鳴りました。",
+   "images": 4
+  },
+  {
    "id": 198061320,
    "title": "イラストの小さな魔法♡ ",
    "url": "https://note.com/crea_2525/n/n24414e55a28c",
@@ -888,8 +909,8 @@
   }
  ],
  "stats": {
-  "count": 39,
-  "likes": 65
+  "count": 40,
+  "likes": 66
  },
- "generatedAt": "2026-12-18 03:13"
+ "generatedAt": "2026-12-18 19:22"
 }
