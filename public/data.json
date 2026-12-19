@@ -38,6 +38,27 @@
  ],
  "articles": [
   {
+   "id": 198514648,
+   "title": "色を重ねて生まれる、冬のぬくもり",
+   "url": "https://note.com/crea_2525/n/n9989f778a2e7",
+   "date": "2026-12-19",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/352221455/rectangle_large_type_2_4da8ff16bcb7ca11402b2b2159420e8d.png?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/352221455/rectangle_large_type_2_4da8ff16bcb7ca11402b2b2159420e8d.png?fit=bounds&quality=80&width=720",
+   "like": 0,
+   "price": 100,
+   "tags": [
+    "#創作",
+    "#AI初心者",
+    "#配色",
+    "#創作ノート",
+    "#CreaStudio",
+    "#冬イラスト"
+   ],
+   "cat": "column",
+   "excerpt": "冬のイラストというと白い雪や淡い水色を思い浮かべることが多いですよね。そこにほんの少し違う色を加えるだけで冷たい冬の景色がどこか温かみのある世界に変わります💞ミルクティーのようなクリーム色夕暮れを思わせるラベンダー頬を染めるような淡いピンクどれも冬のイラストに取り入れてみたくなる色です！",
+   "images": 4
+  },
+  {
    "id": 198199369,
    "title": "冬の1分物語｜手袋が片方だけ帰ってきた日♡",
    "url": "https://note.com/crea_2525/n/n3f6096216b5a",
@@ -909,8 +930,8 @@
   }
  ],
  "stats": {
-  "count": 40,
+  "count": 41,
   "likes": 67
  },
- "generatedAt": "2026-12-19 18:53"
+ "generatedAt": "2026-12-20 02:28"
 }
