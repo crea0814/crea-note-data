@@ -38,6 +38,28 @@
  ],
  "articles": [
   {
+   "id": 198773248,
+   "title": "古本屋の時計が、五分だけ遅れている理由♡",
+   "url": "https://note.com/crea_2525/n/ncb6319989174",
+   "date": "2026-12-20",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/352823965/rectangle_large_type_2_1bdb2c5e35e6010d91c04abab2110fac.jpg?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/352823965/rectangle_large_type_2_1bdb2c5e35e6010d91c04abab2110fac.jpg?fit=bounds&quality=80&width=720",
+   "like": 0,
+   "price": 100,
+   "tags": [
+    "#読書",
+    "#創作",
+    "#短編小説",
+    "#ほっこり",
+    "#オリジナルストーリー",
+    "#メンバー限定",
+    "#CreaStudio"
+   ],
+   "cat": "story",
+   "excerpt": "街の片隅にある、小さな古本屋さん。そのお店の時計はいつも五分だけ遅れています。電池が切れかけているわけでも壊れているわけでもありません。今日は、そんな不思議な時計をめぐる短い物語をお届けします。温かい飲み物を片手に、ゆっくりとお楽しみください♡古本屋の時計が、五分だけ遅れている理由。",
+   "images": 3
+  },
+  {
    "id": 198514648,
    "title": "色を重ねて生まれる、冬のぬくもり",
    "url": "https://note.com/crea_2525/n/n9989f778a2e7",
@@ -86,7 +108,7 @@
    "date": "2026-12-17",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/351207187/rectangle_large_type_2_ac337af16d354e0eef1b9b95515ec86a.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/351207187/rectangle_large_type_2_ac337af16d354e0eef1b9b95515ec86a.png?fit=bounds&quality=80&width=720",
-   "like": 1,
+   "like": 2,
    "price": 0,
    "tags": [
     "#イラスト",
@@ -930,8 +952,8 @@
   }
  ],
  "stats": {
-  "count": 41,
-  "likes": 67
+  "count": 42,
+  "likes": 68
  },
- "generatedAt": "2026-12-20 18:57"
+ "generatedAt": "2026-12-21 02:37"
 }
