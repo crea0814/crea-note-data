@@ -38,6 +38,28 @@
  ],
  "articles": [
   {
+   "id": 200539238,
+   "title": "小さな雑貨が紡ぐ3つの物語",
+   "url": "https://note.com/crea_2525/n/n2f1a22cb1046",
+   "date": "2026-12-28",
+   "eyecatch": "https://assets.st-note.com/production/uploads/images/356863659/rectangle_large_type_2_530e68816ffeaf2656ee7de1198dc442.png?fit=bounds&quality=85&width=1280",
+   "thumb": "https://assets.st-note.com/production/uploads/images/356863659/rectangle_large_type_2_530e68816ffeaf2656ee7de1198dc442.png?fit=bounds&quality=80&width=720",
+   "like": 0,
+   "price": 0,
+   "tags": [
+    "#創作",
+    "#メンバーシップ",
+    "#小さな物語",
+    "#短編物語",
+    "#絵本の世界",
+    "#CreaStudio",
+    "#ほっこり創作部"
+   ],
+   "cat": "story",
+   "excerpt": "イラストの中に描かれた、小さな雑貨。何気なく置かれた鍵や、古いオルゴール、一輪の花。そこには、まだ言葉になっていない物語が隠れているかもしれません。今回は、そんな小さな雑貨を主人公にした、3つの短い創作物語をお届けします。いつもとは少し違う、",
+   "images": 4
+  },
+  {
    "id": 200255872,
    "title": "クリスマスのあとも、ぬくもりは残る♡",
    "url": "https://note.com/crea_2525/n/n9a1f0f197958",
@@ -1066,8 +1088,8 @@
   }
  ],
  "stats": {
-  "count": 47,
+  "count": 48,
   "likes": 80
  },
- "generatedAt": "2026-12-27 19:58"
+ "generatedAt": "2026-12-28 03:22"
 }
