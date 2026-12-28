@@ -44,7 +44,7 @@
    "date": "2026-12-28",
    "eyecatch": "https://assets.st-note.com/production/uploads/images/357266475/rectangle_large_type_2_2e56d8cedcf103f0a56e8df52b7e14b7.png?fit=bounds&quality=85&width=1280",
    "thumb": "https://assets.st-note.com/production/uploads/images/357266475/rectangle_large_type_2_2e56d8cedcf103f0a56e8df52b7e14b7.png?fit=bounds&quality=80&width=720",
-   "like": 0,
+   "like": 1,
    "price": 0,
    "tags": [
     "#推し活",
@@ -1112,7 +1112,7 @@
  ],
  "stats": {
   "count": 49,
-  "likes": 80
+  "likes": 81
  },
- "generatedAt": "2026-12-28 21:50"
+ "generatedAt": "2026-12-29 08:12"
 }
